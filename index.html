@@ -2,11 +2,16 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#103b43">
 <meta name="robots" content="noindex">
 <title>BDPOC Vessel &amp; MGO</title>
-<!-- Bản chính chưa mở qua trang này: tạm chuyển sang bản thử (giữ ?page=… nếu có). Khi đẩy bản chính, thay bằng trang như thu/index.html với URL /exec của bản chính. -->
-<script>location.replace('thu/'+location.search+location.hash);</script>
+<link rel="stylesheet" href="launcher.css">
+<!-- Bản chính. Bản thử ở thu/. -->
+<script>window.LP_EXEC='https://script.google.com/macros/s/AKfycbx8yhwSUoR_jjpiIxRplmv9E_mBsw0OrD8P3hYYJLXe_ofiOBLi-EMVlAWRMdvPgj0L/exec';</script>
 </head>
-<body><p><a href="thu/">Mở BDPOC Vessel &amp; MGO (bản thử)</a></p></body>
+<body>
+<div id="boot"><b>BDPOC</b><small>VESSEL &amp; MGO OPERATIONS</small><div class="spin"></div><p>Đang mở…</p><button class="retry" type="button" hidden>Thử lại</button></div>
+<script src="app.js"></script>
+</body>
 </html>

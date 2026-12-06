@@ -6,11 +6,14 @@ Trang gọi Web App bằng `fetch` không kèm cookie Google. Phía máy chủ l
 
 | File | Vai trò |
 |---|---|
-| `index.html` | Trang gốc, tạm chuyển sang bản thử |
+| `index.html` | Bản chính: `LP_EXEC` = URL `/exec` của bản chính |
 | `thu/index.html` | Bản thử: `LP_EXEC` = URL `/exec` của bản thử |
 | `app.js` | Tải trang hệ thống vào khung, thay `google.script.run`, `url` và `history` |
 | `launcher.css` | Màn hình chờ và khung toàn màn hình |
 
 Đưa lên GitHub Pages: chép toàn bộ thư mục này vào gốc repo, rồi vào Settings › Pages › Deploy from branch `main` / root.
 
-Link: `https://<tài-khoản>.github.io/<repo>/thu/?page=inbox` (hoặc `?page=kpi`).
+Repo: `tahainamvt85/biendongpoc-logisitcs-vessel`.
+
+- Bản chính: `https://tahainamvt85.github.io/biendongpoc-logisitcs-vessel/?page=inbox` (hoặc `?page=kpi`).
+- Bản thử: thêm `thu/` vào trước `?page=`.
